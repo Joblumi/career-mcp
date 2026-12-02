@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "joblumi": { "url": "https://joblumi.com/api/mcp" }
+  }
+}

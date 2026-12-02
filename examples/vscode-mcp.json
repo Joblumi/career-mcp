@@ -1,0 +1,5 @@
+{
+  "servers": {
+    "joblumi": { "type": "http", "url": "https://joblumi.com/api/mcp" }
+  }
+}
