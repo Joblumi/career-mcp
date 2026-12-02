@@ -65,7 +65,7 @@ Settings → Connectors → add a custom MCP server and paste the address. On so
 
 ## About this repository
 
-This repository holds the documentation, client configs and the registry entry ([server.json](server.json)). The server itself is hosted by Joblumi; its source code and scoring rules are not part of this repository.
+This repository holds the documentation, client configs and the registry entry ([server.json](server.json)). The server itself is hosted by Joblumi; its source code and scoring rules are not part of this repository. The MIT license covers the docs and configs in this repository only; it does not cover the hosted Joblumi server or its scoring rules.
 
 Questions or problems: write to us via [joblumi.com](https://joblumi.com/?utm_source=github&utm_medium=readme).
 
